@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Saurabh Gambhir — Senior Backend Engineer. .NET, AWS, microservices portfolio." />
+  <title>Saurabh Gambhir | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#about" class="logo">
+        <span class="logo-bracket">&lt;/&gt;</span>
+        <span>saurabh.dev</span>
+      </a>
+
+      <nav class="nav-desktop">
+        <button data-section="about">About</button>
+        <button data-section="education">Education</button>
+        <button data-section="skill">Skills</button>
+        <button data-section="project">Projects</button>
+        <button data-section="certificate">Certificates</button>
+        <button data-section="contact">Contact</button>
+      </nav>
+
+      <div class="nav-actions">
+        <label class="theme-toggle" aria-label="Toggle theme">
+          <input type="checkbox" id="theme-toggle" checked />
+          <span class="toggle-track">
+            <span class="toggle-sun"><i class="fa-solid fa-sun"></i></span>
+            <span class="toggle-moon"><i class="fa-solid fa-moon"></i></span>
+            <span class="toggle-thumb"></span>
+          </span>
+        </label>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <button data-section="about">About</button>
+      <button data-section="education">Education</button>
+      <button data-section="skill">Skills</button>
+      <button data-section="project">Projects</button>
+      <button data-section="certificate">Certificates</button>
+      <button data-section="contact">Contact</button>
+    </div>
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+  </header>
+
+  <main>
+    <!-- Hero / About -->
+    <section id="about" class="hero section-pad">
+      <div class="hero-grid">
+        <div class="hero-text gsap-hero">
+          <h1 class="hero-name">Saurabh Gambhir</h1>
+          <h2 class="hero-role" id="role-text">Senior Backend Engineer</h2>
+          <p class="hero-bio">
+            Hi! I'm Saurabh. A passionate Senior Backend Engineer with 9+ years of experience
+            building high-performance, scalable systems using
+            <strong>.NET, AWS,</strong> and modern cloud-native tools.
+            <br /><br />
+            I constantly improve my skills by architecting microservices, automating infrastructure,
+            and solving real-world challenges in billing and telecom domains.
+          </p>
+          <div class="hero-cta">
+            <a href="assets/Saurabh-Gambhir-Resume.pdf" class="btn btn-primary" download>
+              <i class="fa-solid fa-download"></i> Download Resume
+            </a>
+            <a href="#contact" class="btn btn-outline" data-section="contact">
+              <i class="fa-solid fa-envelope"></i> Get in Touch
+            </a>
+          </div>
+          <div class="hero-social">
+            <a href="https://www.linkedin.com/in/saurabh-gambhir" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="mailto:saurabhgambhir107@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://leetcode.com/u/saurabhgambhir" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+          </div>
+        </div>
+        <div class="hero-photo-wrap gsap-hero-photo">
+          <div class="photo-frame">
+            <img src="assets/profile.png" alt="Saurabh Gambhir" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section-pad">
+      <h2 class="section-heading gsap-title">EDUCATION</h2>
+      <p class="section-desc gsap-sub">Academic background and qualifications.</p>
+      <div class="timeline">
+        <article class="timeline-card gsap-card left">
+          <span class="timeline-date green">2016</span>
+          <h3>PG Diploma in Information Technology</h3>
+          <p class="timeline-place">Sunbeam Institute, Pune</p>
+          <p class="timeline-text">Post-graduate diploma strengthening core IT fundamentals and software engineering practices.</p>
+        </article>
+        <article class="timeline-card gsap-card right">
+          <span class="timeline-date green">2015</span>
+          <h3>Bachelor of Engineering — Information Technology</h3>
+          <p class="timeline-place">PDVVP College of Engineering, Ahilyanagar</p>
+          <p class="timeline-text">B.E. in Information Technology, building the foundation for a career in backend and distributed systems.</p>
+        </article>
+      </div>
+
+      <h3 class="subsection-heading gsap-title">WORK EXPERIENCE</h3>
+      <div class="timeline experience-timeline">
+        <article class="timeline-card gsap-card left">
+          <span class="timeline-date">Aug 2023 – Present</span>
+          <h3>Senior Software Engineer (Backend)</h3>
+          <p class="timeline-place">CSG International</p>
+          <p class="timeline-text">Architected .NET microservices for GDPR/PCI PII processing, Terraform automation, event-driven Lambda billing, and observability pipelines reducing MTTR by 40%.</p>
+        </article>
+        <article class="timeline-card gsap-card right">
+          <span class="timeline-date">May 2020 – Aug 2023</span>
+          <h3>Software Development Engineer II (Backend)</h3>
+          <p class="timeline-place">CSG International</p>
+          <p class="timeline-text">Delivered serverless .NET/AWS Lambda services (+50% efficiency), owned billing microservices, and low-latency REST APIs for millions of transactions.</p>
+        </article>
+        <article class="timeline-card gsap-card left">
+          <span class="timeline-date">May 2018 – May 2020</span>
+          <h3>Development Consultant (Backend)</h3>
+          <p class="timeline-place">CSG International</p>
+          <p class="timeline-text">Built real-time alert frameworks (+30% reliability), monitoring systems (-20% revenue leakage), and SQL/caching optimizations.</p>
+        </article>
+        <article class="timeline-card gsap-card right">
+          <span class="timeline-date">Feb 2016 – Apr 2018</span>
+          <h3>Software Developer</h3>
+          <p class="timeline-place">Amdocs</p>
+          <p class="timeline-text">Developed billing backend solutions and modernized legacy COBOL components to C, reducing maintenance cost.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skill" class="section-pad">
+      <h2 class="section-heading purple gsap-title">TECHNICAL SKILLS</h2>
+      <p class="section-desc gsap-sub">Technologies and tools I work with daily.</p>
+
+      <div class="skill-block gsap-skill-group">
+        <h3 class="skill-category-title">Backend &amp; Systems</h3>
+        <div class="skill-grid" id="skills-backend"></div>
+      </div>
+      <div class="skill-block gsap-skill-group">
+        <h3 class="skill-category-title">Cloud &amp; DevOps</h3>
+        <div class="skill-grid" id="skills-cloud"></div>
+      </div>
+      <div class="skill-block gsap-skill-group">
+        <h3 class="skill-category-title">Databases &amp; Tools</h3>
+        <div class="skill-grid" id="skills-db"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="project" class="section-pad">
+      <h2 class="section-heading purple gsap-title">PROJECTS</h2>
+      <p class="section-desc gsap-sub">Practical systems built to solve real-world backend and cloud challenges.</p>
+      <div class="projects-grid gsap-projects" id="projects-grid"></div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificate" class="section-pad">
+      <h2 class="section-heading gsap-title">CERTIFICATES</h2>
+      <p class="section-desc gsap-sub">Professional training and domain expertise.</p>
+      <div class="cert-grid gsap-certs" id="cert-grid"></div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-pad">
+      <h2 class="section-heading purple gsap-title">GET IN TOUCH</h2>
+      <p class="section-desc gsap-sub">Have a project in mind? Let's talk.</p>
+      <div class="contact-wrap gsap-contact">
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+        <div class="contact-info">
+          <a href="mailto:saurabhgambhir107@gmail.com" class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>saurabhgambhir107@gmail.com</span>
+          </a>
+          <a href="tel:+919970667470" class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 9970667470</span>
+          </a>
+          <a href="https://www.linkedin.com/in/saurabh-gambhir" target="_blank" rel="noopener" class="contact-item">
+            <i class="fa-brands fa-linkedin"></i>
+            <span>LinkedIn Profile</span>
+          </a>
+          <p class="contact-location"><i class="fa-solid fa-location-dot"></i> Pune, India</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Design &amp; built by <strong>Saurabh Gambhir</strong></p>
+    <p class="footer-copy">&copy; 2026 Saurabh Gambhir. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
